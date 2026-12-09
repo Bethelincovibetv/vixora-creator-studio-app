@@ -1,2 +1,7 @@
-# vixora-creator-studio-app
-webapp built autonomously by Vixora Coding Agent: A sleek, professional web application for the Vixora Creator Studio. The app should include a dashboard, a video renderi
+# Vixora Creator Studio
+Professional creative production suite.
+
+## Setup
+1. Open index.html in any modern browser.
+2. Assets are dynamically served via Pollinations AI.
+3. Styling powered by Tailwind CSS.
